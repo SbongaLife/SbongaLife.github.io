@@ -7,9 +7,10 @@
     <meta charset="UTF-8">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-colour" content="#070b14">
 
     <meta name="description"
-        content="Siyabonga Life Mokoena | Application Developer & ICT Final-Year Student">
+        content="Siyabonga Life Mokoena | Application Developer & ICT Graduate Student">
 
     <title>Siyabonga Mokoena | Portfolio</title>
 
@@ -150,6 +151,45 @@
         border-radius: 20px;
         box-shadow: var(--shadow);
         backdrop-filter: blur(12px);
+    }
+
+    .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .back-to-top {
+        position: fixed;
+        right: 24px;
+        bottom: 24px;
+        width: 48px;
+        height: 48px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: var(--card);
+        color: var(--text);
+        box-shadow: var(--shadow);
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(12px);
+        transition: 0.25s ease;
+        z-index: 900;
+    }
+
+    .back-to-top.visible {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
     }
 
 
@@ -1684,7 +1724,9 @@
         <button
             class="icon-btn menu"
             id="menuBtn"
-            aria-label="Open menu">
+            aria-label="Open menu"
+            aria-controls="nav"
+            aria-expanded="false">
 
             <i class="fa-solid fa-bars"></i>
 
@@ -1738,8 +1780,7 @@
             <!-- SUBTITLE -->
 
             <h2>
-
-                ICT in Application Development Final-Year Student
+                ICT in Application Development | Aspiring Software Developer
 
             </h2>
 
@@ -1868,7 +1909,7 @@
             <p>
 
                 I'm Siyabonga Life Mokoena, an ICT in Application
-                Development Graduate student at iUnivesithi Walter Sisulu.
+                Development Graduate student at iYunivesithi Walter Sisulu.
                 I am passionate about technology, software development,
                 and using creativity to turn ideas into meaningful digital
                 solutions. Throughout my academic journey, I have developed
@@ -1924,7 +1965,7 @@
                     </strong>
 
                     <span>
-                        Final Year
+                        Final Year Graduate
                     </span>
 
                 </div>
@@ -2152,8 +2193,8 @@
                     <ul>
 
                         <li>
-                            Graduated for the Sumsung Innovation
-                            Campus Program.
+                            Graduated from the Samsung Innovation
+                            Campus Programme.
                         </li>
 
                         <li>
@@ -2337,7 +2378,7 @@
             <div class="card skill">
 
                 <img
-                    src="https://tse1.mm.bing.net/th/id/OIP.lAvEHmcN40UjgVPObjA3zwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"
                     alt="IntelliJ IDEA">
 
                 <h3>
@@ -2351,7 +2392,7 @@
             <div class="card skill">
 
                 <img
-                    src="https://tse2.mm.bing.net/th/id/OIP.1L0Uu235kYFyhl344m5uRwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    src="https://cdn.simpleicons.org/lovable/000000"
                     alt="Lovable">
 
                 <h3>
@@ -2393,7 +2434,7 @@
             <div class="card skill">
 
                 <img
-                    src="https://th.bing.com/th/id/OIP.HquNCJU1pL4XoK1PeuxznAAAAA?w=180&h=203&r=0&pid=CanonicalCanvas"
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
                     alt="C#">
 
                 <h3>
@@ -2496,84 +2537,7 @@
                 <div class="project-img">
 
                     <img
-                        src="image/Siyabonga_SIC_graduation.jpg"
-                        alt="Portfolio Website">
-
-                </div>
-
-
-
-                <div class="project-body">
-
-
-                    <h3>
-                        Portfolio Website
-                    </h3>
-
-
-
-                    <p>
-
-                        A modern responsive portfolio
-                        website designed to showcase
-                        my skills, projects and
-                        professional achievements.
-
-                    </p>
-
-
-
-                    <div class="tags">
-
-                        <span class="tag">
-                            HTML
-                        </span>
-
-                        <span class="tag">
-                            CSS
-                        </span>
-
-                        <span class="tag">
-                            JavaScript
-                        </span>
-
-                    </div>
-
-
-
-                    <div class="project-buttons">
-
-                        <a
-                            href="index.html"
-                            class="btn primary"
-                            target="_blank"
-                            rel="noopener noreferrer">
-
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
-                            View Project
-
-                        </a>
-
-                    </div>
-
-
-                </div>
-
-
-            </article>
-
-
-
-            <!-- PROJECT 2 -->
-
-            <article class="card project">
-
-
-                <div class="project-img">
-
-                    <img
-                        src="image/PRJ2_Class_Attendence.png"
+                        src="image/PRJ1_Class_Attendence.png"
                         alt="WSU Smart Attendance Register">
 
                 </div>
@@ -2652,8 +2616,71 @@
 
 
             </article>
+            
+            <!-- PROJECT 2 -->
+
+            <article class="card project">
 
 
+                <div class="project-img">
+
+                    <img
+                        src="image/PRJ2_Eco_Pioneer.png"
+                        alt="Eco Pioneer Waste Management System">
+
+                </div>
+
+
+
+                <div class="project-body">
+
+
+                    <h3>
+                    Eco Pioneer Waste Management System Windows Form Application
+
+                    </h3>
+
+
+
+                    <p>
+
+                        Eco Pioneer is a digital waste management application designed 
+                        to address poor waste disposal and waste collection challenges 
+                        in the Motherwell community, Gqeberha. The system aims to 
+                        provide a convenient platform where community members can report 
+                        waste-related issues, upload photos as evidence, track the progress 
+                        of reported complaints, and access waste collection schedules.
+                        The application also incorporates educational tutorials and 
+                        frequently asked questions to promote responsible waste management 
+                        and environmental awareness. It supports three main user roles: 
+                        community members, waste management companies, and administrators, 
+                        allowing for improved communication, complaint management, and 
+                        coordination of waste collection services.
+                        Project Goal: To promote a cleaner, healthier and more sustainable 
+                        community through technology. 
+                       
+
+                    </p>
+
+
+
+                    <div class="tags">
+
+                        <span class="tag">
+                            Visual Studio
+                        </span>
+
+                        <span class="tag">
+                            SQL
+                        </span>
+
+                
+
+                    </div>
+
+                </div>
+
+            </article>
 
             <!-- PROJECT 3 -->
 
@@ -2741,9 +2768,87 @@
 
                 </div>
 
+            </article>
+
+
+            <!-- PROJECT 4 -->
+
+            <article class="card project">
+
+
+                <div class="project-img">
+
+                    <img
+                        src="image/PRJ4_My_Web_Portfolio.png"
+                        alt="Portfolio Website">
+
+                </div>
+
+
+
+                <div class="project-body">
+
+
+                    <h3>
+                        Portfolio Website
+                    </h3>
+
+
+
+                    <p>
+
+                        A modern responsive portfolio
+                        website designed to showcase
+                        my skills, projects and
+                        professional achievements.
+
+                    </p>
+
+
+
+                    <div class="tags">
+
+                        <span class="tag">
+                            HTML
+                        </span>
+
+                        <span class="tag">
+                            CSS
+                        </span>
+
+                        <span class="tag">
+                            JavaScript
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="project-buttons">
+
+                        <a
+                            href="index.html"
+                            class="btn primary"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            View Project
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
 
             </article>
 
+
+
+            
 
         </div>
 
@@ -3029,7 +3134,7 @@
 
 
             <p>
-                Software Developer & ICT Final-Year Student
+                Software Developer & ICT Graduate Student
             </p>
 
 
@@ -3212,7 +3317,9 @@
                 class="form">
 
 
+                <label class="sr-only" for="contactName">Your Name</label>
                 <input
+                    id="contactName"
                     type="text"
                     name="name"
                     placeholder="Your Name"
@@ -3220,14 +3327,18 @@
                     minlength="2">
 
 
+                <label class="sr-only" for="contactEmail">Your Email Address</label>
                 <input
+                    id="contactEmail"
                     type="email"
                     name="email"
                     placeholder="Your Email Address"
                     required>
 
 
+                <label class="sr-only" for="contactMessage">Write your message</label>
                 <textarea
+                    id="contactMessage"
                     name="message"
                     placeholder="Write your message here..."
                     required
@@ -3269,11 +3380,21 @@
 
 <footer>
 
-    © 2026 Siyabonga Mokoena.
+    © <span id="currentYear">2026</span> Siyabonga Mokoena.
 
     All rights reserved.
 
 </footer>
+
+<button
+    type="button"
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
 
 
 
@@ -3339,6 +3460,11 @@
                 "Close menu"
             );
 
+            menuBtn.setAttribute(
+                "aria-expanded",
+                "true"
+            );
+
         } else {
 
             icon.className =
@@ -3347,6 +3473,11 @@
             menuBtn.setAttribute(
                 "aria-label",
                 "Open menu"
+            );
+
+            menuBtn.setAttribute(
+                "aria-expanded",
+                "false"
             );
 
         }
@@ -3373,9 +3504,43 @@
                     "Open menu"
                 );
 
+                menuBtn.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
             });
 
         });
+
+
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape" && nav.classList.contains("open")) {
+
+            nav.classList.remove("open");
+
+            menuBtn
+                .querySelector("i")
+                .className =
+                "fa-solid fa-bars";
+
+            menuBtn.setAttribute(
+                "aria-label",
+                "Open menu"
+            );
+
+            menuBtn.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+            menuBtn.focus();
+
+        }
+
+    });
 
 
 
@@ -3424,8 +3589,18 @@
 
 
 
+    const savedTheme =
+        localStorage.getItem("theme");
+
+
+    const prefersLight =
+        window.matchMedia &&
+        window.matchMedia("(prefers-color-scheme: light)").matches;
+
+
     if (
-        localStorage.getItem("theme") === "light"
+        savedTheme === "light" ||
+        (!savedTheme && prefersLight)
     ) {
 
         document.body.classList.add("light");
@@ -3661,6 +3836,52 @@
     /* Initial update */
 
     updateTimelineProgress();
+
+
+
+    /* ============================================
+       BACK TO TOP
+    ============================================ */
+
+    const backToTop =
+        document.getElementById("backToTop");
+
+
+    const currentYear =
+        document.getElementById("currentYear");
+
+
+    if (currentYear) {
+
+        currentYear.textContent =
+            new Date().getFullYear();
+
+    }
+
+
+    window.addEventListener("scroll", function () {
+
+        if (window.scrollY > 700) {
+
+            backToTop.classList.add("visible");
+
+        } else {
+
+            backToTop.classList.remove("visible");
+
+        }
+
+    });
+
+
+    backToTop.addEventListener("click", function () {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    });
 
 
 
